@@ -15,6 +15,12 @@ Correct, rewrite, translate and dictate text in any Mac app · Text in jedem Mac
 - **Your own skills** – write instructions that can also run automatically.
 - **Choose the model** – Apple's built-in model or a small language model that you download in the app.
 
+![Sidebar, recording and menu for selected text](shots/overview-en.png)
+
+| Your own skills | Choose a model | Dictation history |
+| --- | --- | --- |
+| ![Your own skills](shots/skills-en.png) | ![Choose a model](shots/model-en.png) | ![Dictation history](shots/history-en.png) |
+
 ### Privacy
 
 Your texts and recordings never leave your Mac. The app blocks its own internet access. Two separate helpers go online: one downloads models from Hugging Face, the other checks GitHub for updates. Both see your IP address, but never your texts. The update check can be turned off. On first start the app may download a recommended model (1.3 GB).
@@ -37,6 +43,12 @@ The source code is not hosted here. Licenses of the software used are listed in 
 - **Diktieren** – fn halten und sprechen. Füllwörter und Versprecher werden geglättet.
 - **Eigene Skills** – Anweisungen, die auf Wunsch auch von selbst laufen.
 - **Modell wählen** – Apples eingebautes Modell oder ein kleines Sprachmodell, das du in der App lädst.
+
+![Seitenleiste, Aufnahme und Menü für markierten Text](shots/overview-de.png)
+
+| Eigene Skills | Modell wählen | Verlauf der Diktate |
+| --- | --- | --- |
+| ![Eigene Skills](shots/skills-de.png) | ![Modell wählen](shots/model-de.png) | ![Verlauf der Diktate](shots/history-de.png) |
 
 ### Datenschutz
 
